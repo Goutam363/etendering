@@ -24,6 +24,15 @@ The tendering process is implemented on the Ethereum blockchain, ensuring bid co
    - No vendor modified(ensured by blockchain) their bid after submission.
    - The lowest bidder is awarded the contract.
 
+## Smart Contract Architecture
+
+The core logic of the eTendering system is implemented in the smart contract **`Etendering.sol`**.  
+This contract governs the tendering workflow, enforces the commit-reveal scheme, and performs integrity and corruption checks.
+
+The following diagram illustrates the **functional dependency graph** of the smart contract, showcasing how the internal functions and components interact:
+
+![Functional Dependency Graph](FunctionalDependency_eTendering.png)
+
 ## Prerequisites
 - **Node.js**: Version v22.16.0 or higher.
 - **npm**: Version 10.9.2 or higher.
@@ -31,7 +40,7 @@ The tendering process is implemented on the Ethereum blockchain, ensuring bid co
 - **Ethereum Network**: Access to a testnet (e.g., Sepolia) or mainnet with the deployed contract "Etendering.sol".
 - **Environment Variable**: `VITE_CONTRACT_ADDRESS` set to the deployed smart contract address.
 
-## Steps to run
+## Steps To Run
 1. **Clone the Repository**:
    ```bash
    git clone https://github.com/Goutam363/etendering
