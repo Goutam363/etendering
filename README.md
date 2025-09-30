@@ -21,7 +21,7 @@ The tendering process is implemented on the Ethereum blockchain, ensuring bid co
 2. **Reveal Phase**: Vendors reveal their bid amount and secret, which are verified against the submitted hash.
 3. **Winner Selection**: IIT Bhilai selects the vendor with the lowest bid as the winner.
 4. **Corruption Check**: The contract verifies that:
-   - No vendor modified their bid after submission.
+   - No vendor modified(ensured by blockchain) their bid after submission.
    - The lowest bidder is awarded the contract.
 
 ## Prerequisites
