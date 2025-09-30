@@ -1,0 +1,61 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Existing dark mode overrides */
+html.dark .bg-gray-100 {
+  background-color: #111827; /* bg-gray-900 */
+}
+html.dark .bg-white {
+  background-color: #1f2937; /* bg-gray-800 */
+}
+html.dark .text-blue-800 {
+  color: #93c5fd; /* text-blue-300 */
+}
+html.dark .text-gray-700 {
+  color: #e5e7eb; /* text-gray-200 */
+}
+html.dark .text-blue-600 {
+  color: #60a5fa; /* text-blue-400 */
+}
+html.dark .text-gray-600 {
+  color: #9ca3af; /* text-gray-400 */
+}
+html.dark .text-red-600 {
+  color: #f87171; /* text-red-400 */
+}
+html.dark .text-green-600 {
+  color: #34d399; /* text-green-400 */
+}
+html.dark .bg-gray-200 {
+  background-color: #374151; /* bg-gray-700 */
+}
+html.dark .hover\:bg-gray-300:hover {
+  background-color: #4b5563; /* hover:bg-gray-600 */
+}
+html.dark .border-gray-300 {
+  border-color: #4b5563; /* border-gray-600 */
+}
+html.dark .bg-blue-600 {
+  background-color: #3b82f6; /* bg-blue-600 or bg-blue-500 */
+}
+html.dark .hover\:bg-blue-700:hover {
+  background-color: #2563eb; /* hover:bg-blue-500 */
+}
+html.dark .focus\:ring-blue-500:focus {
+  --tw-ring-color: #60a5fa; /* focus:ring-blue-400 */
+}
+html.dark .bg-blue-50 {
+  background-color: #1e3a8a; /* bg-blue-900/50 */
+}
+
+/* New rule for input text visibility in dark mode */
+html.dark input.text-gray-900 {
+  color: #e5e7eb; /* Equivalent to text-gray-100 */
+}
+
+/* Smooth transitions */
+html, body, [class*="bg-"], [class*="text-"], [class*="border-"] {
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
