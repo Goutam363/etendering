@@ -34,7 +34,7 @@ The tendering process is implemented on the Ethereum blockchain, ensuring bid co
 ## Steps to run
 1. **Clone the Repository**:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/Goutam363/etendering
    cd etendering
    ```
 2. **Install Dependencies**:
